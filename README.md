@@ -1,51 +1,77 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=500&color=0366D6&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Akash+%F0%9F%91%8B;Research+Scholar;Competitive+Programmer" alt="Typing SVG" />
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-- 🔬 Research interests: **Software‑Defined Networking (SDN)** and **Fuzzing**
-- 💻 I enjoy building efficient and scalable software 
-- 🏆 Passionate about **Competitive Programming** and solving algorithmic challenges
-- 🌱 Always learning: diving deeper into networking, fuzzing and distributed systems
-- 🎓 Currently pursuing a **Master’s with Research** in **Computer Science**
--  **Software‑Defined Networking (SDN)** – exploring programmable network control planes, distributed algorithms etc.
-- **Fuzzing** – building fuzzers to discover vulnerabilities in network protocols and network softwares.
-
----
-
-## 🛠️ Tech Stack
-
-| Category              | Tools & Languages                                                                                                                                                                                                                                                                                                                                                                                                                |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Languages**         | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)                                                                                                     |
-| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![ONOS\|78](https://img.shields.io/badge/ONOS-SDN-blue?style=flat-square) ![Mininet](https://img.shields.io/badge/Mininet-Emulation-orange?style=flat-square)                                                                                                                                                                       |
-| **Research Areas**    | Software‑Defined Networking, Fuzzing, Network Security                                                                                                                                                                                                                                                                                                                                                                           |
-| **Frameworks**        | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) |
-
----
-
-## 📈 Competitive Programming & Problem Solving
+<h1 align="center">Akash</h1>
 
 <p align="center">
-  <a href="https://leetcode.com/your-leetcode-username" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/codex47?theme=dark&font=Karma&ext=contest" alt="LeetCode Stats" width="400"/>
-  </a>
+  <strong>M.Tech Computer Science · Software Engineer · Systems, Backend & Distributed Systems</strong>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/akash4-mishra">LinkedIn</a>
+  ·
+  <a href="mailto:mishraakashmishra19@gmail.com">Email</a>
+  ·
+  <a href="https://leetcode.com/u/codex47">LeetCode</a>
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## About
 
-<div align="center">
-  <a href="https://github.com/akash4-sys">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=akash4-sys&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash4-sys&layout=compact&langs_count=8&theme=default&hide_border=true" />
-  </a>
-</div>
+I am an MSR Computer Science student working across software engineering, computer networks, distributed systems, and backend development.
+
+My current research explores automated testing and fuzzing of distributed network-control software. I build tooling and experimentation infrastructure using Python, Linux, Docker, ONOS, Atomix, Mininet, Open vSwitch, and REST APIs. This work has involved container orchestration, service lifecycle management, network emulation, event and log analysis, software packaging, and reproducible environment setup.
+
+Alongside systems work, I build backend and full-stack applications using the MERN stack. I use C++ for competitive programming and algorithmic problem solving.
+
+I am currently interested in internship and early-career opportunities in systems engineering, backend engineering, distributed systems, networking, and software engineering.
 
 ---
 
-*Thank you for visiting! Feel free to explore my repositories and reach out if you’d like to collaborate or chat about research, competitive programming, or anything tech.*
+## Technical Skills
+
+| Area                      | Technologies                                                                                     |
+| ------------------------- | ------------------------------------------------------------------------------------------------ |
+| **Languages**             | Python, C++, JavaScript, TypeScript, Java                                                        |
+| **Systems & Networking**  | Linux, Docker, TCP/IP, OpenFlow, Software-Defined Networking, distributed systems                |
+| **SDN & Experimentation** | ONOS, Atomix, Mininet, Open vSwitch                                                              |
+| **Backend & Web**         | Node.js, Express, React, MongoDB, REST APIs                                                      |
+| **Engineering Tools**     | Git, GitHub, uv, Maven, Bazel, Karaf/OSGi, Wireshark                                             |
+| **Current Focus**         | Fuzzing, test-harness design, failure detection, event correlation, reproducible experimentation |
+
+---
+
+## Selected Engineering Work
+
+### Distributed SDN Test Infrastructure
+
+Developing reusable Python tooling for creating, controlling, and observing containerized ONOS and Atomix clusters connected to emulated Mininet networks. The tooling covers node lifecycle operations, topology changes, REST integration, structured configuration, logging, and package-based distribution.
+
+### Stateful Cluster Fuzzing Research
+
+Building a research prototype for exercising distributed network-control software through stateful operation sequences and controlled fault injection. Current work includes failure-oracle design, event correlation, log-based diagnosis, and improving the reliability of long-running fuzzing campaigns.
+
+### Backend and Full-Stack Development
+
+Built web applications using React, Node.js, Express, and MongoDB, with experience designing APIs, application logic, and user-facing interfaces.
+
+---
+
+## Problem Solving
+
+I use competitive programming to maintain strong foundations in algorithms, data structures, correctness, and performance. I primarily compete using C++ and have reached a **2000+ LeetCode contest rating**.
+
+---
+
+## Current Direction
+
+I am strengthening my work at the intersection of systems engineering and software development: building reliable automation, understanding failure modes in distributed software, and turning research infrastructure into maintainable engineering artifacts.
+
+---
+
+<p align="center">
+  <a href="https://linkedin.com/in/akash4-mishra">LinkedIn</a>
+  ·
+  <a href="mailto:mishraakashmishra19@gmail.com">Email</a>
+  ·
+  <a href="https://leetcode.com/u/codex47">LeetCode</a>
+</p>
+::: ​​
